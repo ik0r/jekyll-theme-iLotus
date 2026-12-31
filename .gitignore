@@ -1,10 +1,6 @@
-Gemfile.lock
-.jekyll-cache
-
-_posts
 _site
-
-*.gem
+.jekyll-cache
+Gemfile.lock
 .bundle
 vendor
 .DS_Store

@@ -19,3 +19,9 @@ menu_items:
   - title: 关于我
     url: /contact.html
     icon: fa-solid fa-user
+  - title: 友情链接
+    url: /links.html
+    icon: fa-solid fa-link
+  - title: 博客源代码
+    url: https://github.com/ik0r/jekyll-theme-iLotus
+    icon: fa-brands fa-github

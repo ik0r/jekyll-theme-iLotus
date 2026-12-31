@@ -1,8 +1,8 @@
 title: iLotus
-tagline: Yet another Jekyll theme
-description: A clean and simple Jekyll theme.
-url: ""
-baseurl: ""
+tagline: Just another Jekyll blog.
+description: iLotus 主题演示站点
+url: "https://isay.me"
+baseurl: "/jekyll-theme-iLotus"
 lang: zh-CN
 
 theme: jekyll-theme-ilotus
@@ -11,13 +11,22 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
 
-sass:
-  style: compressed
+permalink: /:year/:month/:title.html
+timezone: Asia/Shanghai
 
-exclude:
-  - Gemfile
-  - Gemfile.lock
-  - README.md
-  - LICENSE
-  - jekyll-theme-iLotus.gemspec
-  - vendor
+comments:
+  provider: disqus
+  disqus:
+    shortname: jekyll-theme-ilotus
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      comments: true
+  - scope:
+      path: ""
+      type: pages
+    values:
+      comments: false
