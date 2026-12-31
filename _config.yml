@@ -1,0 +1,23 @@
+title: iLotus
+tagline: Yet another Jekyll theme
+description: A clean and simple Jekyll theme.
+url: ""
+baseurl: ""
+lang: zh-CN
+
+theme: jekyll-theme-ilotus
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+sass:
+  style: compressed
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - jekyll-theme-iLotus.gemspec
+  - vendor

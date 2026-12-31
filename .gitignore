@@ -1,7 +1,10 @@
-_config.yml
-Gemfile
 Gemfile.lock
 .jekyll-cache
 
 _posts
 _site
+
+*.gem
+.bundle
+vendor
+.DS_Store
