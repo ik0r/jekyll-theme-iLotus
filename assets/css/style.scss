@@ -1,10 +1,8 @@
 ---
 ---
 
-@baseurl: "{{ site.baseurl }}";
-
-@import 'libs/font-awesome';
-@import 'libs/rouge-github';
-@import 'libs/normalize';
-@import 'libs/typo';
-@import 'jekyll-theme-iLotus';
+@use "libs/font-awesome";
+@use "libs/rouge-github";
+@use "libs/normalize";
+@use "libs/typo";
+@use "jekyll-theme-ilotus";

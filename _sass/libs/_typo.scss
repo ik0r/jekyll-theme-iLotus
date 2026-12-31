@@ -1,18 +1,11 @@
-@charset "utf-8";
-
 /* 防止用户自定义背景颜色对网页的影响，添加让用户可以自定义字体 */
 html {
   color: #333;
   background: #fff;
-  -webkit-text-size-adjust: 100%;
-  -ms-text-size-adjust: 100%;
-  text-rendering: optimizelegibility;
 }
 
 /* 如果你的项目仅支持 IE9+ | Chrome | Firefox 等，推荐在 <html> 中添加 .borderbox 这个 class */
 html.borderbox *, html.borderbox *:before, html.borderbox *:after {
-  -moz-box-sizing: border-box;
-  -webkit-box-sizing: border-box;
   box-sizing: border-box;
 }
 
@@ -22,7 +15,7 @@ body, dl, dt, dd, ul, ol, li, h1, h2, h3, h4, h5, h6, pre, code, form, fieldset,
   padding: 0;
 }
 
-/* 重设 HTML5 标签, IE 需要在 js 中 createElement(TAG) */
+/* 重设 HTML5 标签 */
 article, aside, details, figcaption, figure, footer, header, menu, nav, section {
   display: block;
 }
@@ -35,12 +28,6 @@ audio, canvas, video {
 /* 要注意表单元素并不继承父级 font 的问题 */
 body, button, input, select, textarea {
   font: 300 1em/1.8 PingFang SC, Lantinghei SC, Microsoft Yahei, Hiragino Sans GB, Microsoft Sans Serif, WenQuanYi Micro Hei, sans-serif;
-}
-
-button::-moz-focus-inner,
-input::-moz-focus-inner {
-  padding: 0;
-  border: 0;
 }
 
 /* 去掉各Table cell 的边距并让其边重合 */
@@ -71,7 +58,7 @@ blockquote {
 }
 
 /* Firefox 以外，元素没有下划线，需添加 */
-acronym, abbr {
+abbr {
   border-bottom: 1px dotted;
   font-variant: normal;
   text-decoration: none;
@@ -113,8 +100,8 @@ sub, sup {
   position: relative;
 }
 
-:root sub, :root sup {
-  vertical-align: baseline; /* for ie9 and other modern browsers */
+sub, sup {
+  vertical-align: baseline;
 }
 
 sup {
@@ -149,12 +136,7 @@ ins, a {
   text-decoration: none;
 }
 
-/* 专名号：虽然 u 已经重回 html5 Draft，但在所有浏览器中都是可以使用的，
- * 要做到更好，向后兼容的话，添加 class="typo-u" 来显示专名号
- * 关于 <u> 标签：http://www.whatwg.org/specs/web-apps/current-work/multipage/text-level-semantics.html#the-u-element
- * 被放弃的是 4，之前一直搞错 http://www.w3.org/TR/html401/appendix/changes.html#idx-deprecated
- * 一篇关于 <u> 标签的很好文章：http://html5doctor.com/u-element/
- */
+/* 专名号：添加 class="typo-u" 显示专名号 */
 u, .typo-u {
   text-decoration: underline;
 }
@@ -177,7 +159,6 @@ pre {
   border: 1px solid #ddd;
   padding: 1em 1.5em;
   display: block;
-  -webkit-overflow-scrolling: touch;
 }
 
 /* 一致化 horizontal rule */
@@ -213,10 +194,6 @@ strong, b {
 
 .clearfix:after {
   clear: both;
-}
-
-.clearfix {
-  zoom: 1;
 }
 
 /* 强制文本换行 */
@@ -314,9 +291,9 @@ h1, h2, h3, h4, h5, h6 {
   border-bottom: none;
 }
 
-/* 去除 webkit 中 input 和 textarea 的默认样式  */
+/* 去除 input 和 textarea 的默认样式  */
 .typo-input, .typo-textarea {
-  -webkit-appearance: none;
+  appearance: none;
   border-radius: 0;
 }
 

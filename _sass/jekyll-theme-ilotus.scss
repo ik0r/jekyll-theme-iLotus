@@ -16,8 +16,6 @@ Author: 展新(pizner@gmail.com)
 html {
   color: #1F0909;
   background: #f3f2ee;
-  -webkit-text-size-adjust: 100%;
-  -ms-text-size-adjust: 100%;
 }
 
 blockquote {
@@ -87,10 +85,6 @@ pre code{
 
 .fn-clear:after {
   clear: both
-}
-
-.fn-clear {
-  zoom: 1
 }
 
 .fn-img {
@@ -170,7 +164,6 @@ h4,
 h5,
 h6 {
   font-weight: 500;
-  font-weight: 700\9;
   color: #333;
 }
 
@@ -292,9 +285,6 @@ h6 {
   width: 58px;
   height: 100%;
   background: #474747;
-  background: -moz-linear-gradient( 180deg, #292929 0%, #404040 8%, #474747 14%, #474747 100%);
-  background: -webkit-linear-gradient( 180deg, #292929 0%, #404040 8%, #474747 14%, #474747 100%);
-  background: -ms-linear-gradient( 180deg, #292929 0%, #404040 8%, #474747 14%, #474747 100%);
   background: linear-gradient( 180deg, #292929 0%, #404040 8%, #474747 14%, #474747 100%);
   border-right: 1px solid #212121;
   position: fixed;
@@ -334,8 +324,6 @@ h6 {
 .lotus-nav ul .current a {
   text-decoration: none;
   box-shadow: 1px 1px 24px rgba(0, 0, 0, 0.8) inset;
-  -moz-transition: box-shadow .3s linear;
-  -webkit-transition: box-shadow .3s linear;
   transition: box-shadow .3s linear;
   text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
 }
@@ -378,7 +366,7 @@ h6 {
 
 .lotus-404 {
   padding-top: 20em;
-  background: url(images/404.png) no-repeat center 0;
+  background: url(../images/404.png) no-repeat center 0;
 }
 
 .lotus-post img, .lotus-article img {
@@ -470,9 +458,6 @@ h6 {
 
 .iLight .lotus-nav {
   background: #f1f1ed;
-  background: -moz-linear-gradient( 180deg, #e3e3e3 0%, #f1f1ed 8%, #f1f1ed 14%, #f1f1ed 100%);
-  background: -webkit-linear-gradient( 180deg, #e3e3e3 0%, #f1f1ed 8%, #f1f1ed 14%, #f1f1ed 100%);
-  background: -ms-linear-gradient( 180deg, #e3e3e3 0%, #f1f1ed 8%, #f1f1ed 14%, #f1f1ed 100%);
   background: linear-gradient( 180deg, #e3e3e3 0%, #f1f1ed 8%, #f1f1ed 14%, #f1f1ed 100%);
   border-right: 1px solid #dfdfdf;
 }
@@ -498,8 +483,6 @@ h6 {
   background: #CD0001;
   color: #FEFEFE;
   box-shadow: 1px 1px 24px rgba(0, 0, 0, 0.6) inset;
-  -moz-transition: box-shadow .3s linear, background .3s linear, color .3s linear;
-  -webkit-transition: box-shadow .3s linear, background .3s linear, color .3s linear;
   transition: box-shadow .3s linear, background .3s linear, color .3s linear;
   text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
 }
@@ -539,12 +522,6 @@ h6 {
     width: 1024px;
   }
   .lotus-post-columns-2 {
-    -moz-column-count: 2;
-    -moz-column-gap: 3em;
-    -moz-column-rule: #c8c8c8 1px dotted;
-    -webkit-column-count: 2;
-    -webkit-column-gap: 3em;
-    -webkit-column-rule: #c8c8c8 1px dotted;
     column-count: 2;
     column-gap: 3em;
     column-rule: #c8c8c8 1px dotted;
@@ -588,9 +565,6 @@ h6 {
     top: 0;
     position: absolute;
     z-index: 1000;
-    background: -moz-linear-gradient( 90deg, #292929 0%, #404040 8%, #474747 14%, #474747 100%);
-    background: -webkit-linear-gradient( 90deg, #292929 0%, #404040 8%, #474747 14%, #474747 100%);
-    background: -ms-linear-gradient( 90deg, #292929 0%, #404040 8%, #474747 14%, #474747 100%);
     background: linear-gradient( 90deg, #292929 0%, #404040 8%, #474747 14%, #474747 100%);
     border-left: none;
     border-bottom: 1px solid #212121;
@@ -627,9 +601,6 @@ h6 {
 
   .iLight .lotus-nav {
     background: #f1f1ed;
-    background: -moz-linear-gradient( 90deg, #e3e3e3 0%, #f1f1ed 8%, #f1f1ed 14%, #f1f1ed 100%);
-    background: -webkit-linear-gradient( 90deg, #e3e3e3 0%, #f1f1ed 8%, #f1f1ed 14%, #f1f1ed 100%);
-    background: -ms-linear-gradient( 90deg, #e3e3e3 0%, #f1f1ed 8%, #f1f1ed 14%, #f1f1ed 100%);
     background: linear-gradient( 90deg, #e3e3e3 0%, #f1f1ed 8%, #f1f1ed 14%, #f1f1ed 100%);
     border-right: none;
     border-bottom: 1px solid #dfdfdf;
