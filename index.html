@@ -1,37 +1,172 @@
----
-layout: default
----
-<section class="lotus-logo fn-clear">
-    <hgroup class="violet-site">
-        <h1><a href="{{ '/' | relative_url }}" >{{ site.title }}</a></h1>
-        <h2>{{ site.subTitle }}</h2>
-    </hgroup><!-- //violet-site -->
+<!DOCTYPE html>
+<html id="J-html" lang="zh-CN">
+<head>
+  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>iLotus | Just another Jekyll blog.</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="iLotus" />
+<meta property="og:locale" content="zh_CN" />
+<meta name="description" content="iLotus 主题演示站点" />
+<meta name="twitter:description" property="og:description" content="iLotus 主题演示站点" />
+<link rel="canonical" href="https://isay.me/jekyll-theme-iLotus/" />
+<meta property="og:url" content="https://isay.me/jekyll-theme-iLotus/" />
+<meta property="og:site_name" content="iLotus" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="iLotus" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","description":"iLotus 主题演示站点","headline":"iLotus","name":"iLotus","url":"https://isay.me/jekyll-theme-iLotus/"}</script>
+<!-- End Jekyll SEO tag -->
+
+  <link type="application/atom+xml" rel="alternate" href="https://isay.me/jekyll-theme-iLotus/feed.xml" title="iLotus" />
+  <link rel="stylesheet" href="/jekyll-theme-iLotus/assets/css/style.css" />
+  
+</head>
+<body class="home blog lotus index">
+  
+  <nav class="lotus-nav" aria-label="主导航">
+  <ul>
+    
+    
+    
+    
+    
+    <li class="home current">
+      
+      <a href="/jekyll-theme-iLotus/" rel="bookmark" title="首页" aria-label="首页" aria-current="page">
+        <i class="fa-solid fa-house" aria-hidden="true"></i>
+      </a>
+      
+    </li>
+    
+    
+    
+    
+    
+    <li class=" ">
+      
+      <a href="/jekyll-theme-iLotus/archives.html" rel="bookmark" title="文章归档" aria-label="文章归档">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </a>
+      
+    </li>
+    
+    
+    
+    
+    
+    <li class=" ">
+      
+      <a href="/jekyll-theme-iLotus/tags.html" rel="bookmark" title="文章标签" aria-label="文章标签">
+        <i class="fa-solid fa-tags" aria-hidden="true"></i>
+      </a>
+      
+    </li>
+    
+
+    
+    
+    
+    
+    
+    <li class=" ">
+      
+      <a href="/jekyll-theme-iLotus/contact.html" rel="bookmark" title="关于我" aria-label="关于我">
+        <i class="fa-solid fa-user" aria-hidden="true"></i>
+      </a>
+      
+    </li>
+    
+    
+    
+    
+    
+    <li class=" ">
+      
+      <a href="/jekyll-theme-iLotus/links.html" rel="bookmark" title="友情链接" aria-label="友情链接">
+        <i class="fa-solid fa-link" aria-hidden="true"></i>
+      </a>
+      
+    </li>
+    
+    
+    
+    
+    
+    <li class=" ">
+      
+      <a href="https://github.com/ik0r/jekyll-theme-iLotus" rel="bookmark noopener noreferrer" target="_blank" title="博客源代码" aria-label="博客源代码">
+        <i class="fa-brands fa-github" aria-hidden="true"></i>
+      </a>
+      
+    </li>
+    
+  </ul>
+</nav>
+
+
+  <section class="lotus-logo fn-clear">
+  <hgroup class="violet-site">
+    <h1><a href="/jekyll-theme-iLotus/" >iLotus</a></h1>
+    <h2>Just another Jekyll blog.</h2>
+  </hgroup><!-- //violet-site -->
 </section>
-{% for rpost in site.posts limit:4 %}
+
 <article class="lotus-article">
-    <h3><a href="{{ rpost.url | relative_url }}" title="{{ rpost.title }}" rel="bookmark">{{ rpost.title }}</a></h3>
-    <p itemprop="description">{{ rpost.content }}</p>
+  <h3><a href="/jekyll-theme-iLotus/2014/01/iLotus.html" title="iLotus主题更新" rel="bookmark">iLotus主题更新</a></h3>
+  <p><p>没什么特殊原因，这个主题还是值得一用。</p>
+</p>
 </article>
-{% endfor %}
+
 <section class="lotus-double fn-clear">
-    <article class="article article-first">
-    <h3>近期文章</h3>
-        <ul>
-            {% for npost in site.posts limit:4 offset:4 %}
-            <li><a href="{{ npost.url | relative_url }}" pubdate="{{ npost.date | date_to_utc | date: '%Y-%m-%d' }}" title="{{ npost.title }}" rel="bookmark">{{ npost.title }}</a></li>
-            {% endfor %}
-        </ul>
-    </article>
-    <article class="article article-last">
-    <h3>相关页面</h3>
+  <article class="article article-first">
+  <h3>近期文章</h3>
     <ul>
-        {% for page in site.html_pages %}
-        {% if page.url != '/'%}
-        <li>
-            <a href="{{ page.url | relative_url }}" rel="bookmark" title="{{page.title}}">{{ page.title }}</a>
-        </li>
-        {% endif %}
-        {% endfor %}
+      
     </ul>
-    </article>
+  </article>
+  <article class="article article-last">
+  <h3>相关页面</h3>
+  <ul>
+    
+    
+    <li>
+      <a href="/jekyll-theme-iLotus/archives.html" rel="bookmark" title="文章归档">文章归档</a>
+    </li>
+    
+    
+    
+    <li>
+      <a href="/jekyll-theme-iLotus/contact.html" rel="bookmark" title="关于我">关于我</a>
+    </li>
+    
+    
+    
+    
+    
+    <li>
+      <a href="/jekyll-theme-iLotus/links.html" rel="bookmark" title="友情链接">友情链接</a>
+    </li>
+    
+    
+    
+    <li>
+      <a href="/jekyll-theme-iLotus/tags.html" rel="bookmark" title="文章标签">文章标签</a>
+    </li>
+    
+    
+  </ul>
+  </article>
 </section>
+
+
+  <footer class="lotus-footer">
+  <p>Copyright © 2011–2027 iLotus All rights reserved. Design by <a href="https://github.com/pizn/iLotus" target="_blank" rel="noopener noreferrer">zhanxin</a>.</p>
+</footer>
+
+  
+</body>
+</html>

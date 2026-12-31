@@ -1,34 +1,154 @@
----
-layout: page
-title: 文章归档
----
+<!DOCTYPE html>
+<html id="J-html" lang="zh-CN">
+<head>
+  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>文章归档 | iLotus</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="文章归档" />
+<meta property="og:locale" content="zh_CN" />
+<meta name="description" content="iLotus 主题演示站点" />
+<meta name="twitter:description" property="og:description" content="iLotus 主题演示站点" />
+<link rel="canonical" href="https://isay.me/jekyll-theme-iLotus/archives.html" />
+<meta property="og:url" content="https://isay.me/jekyll-theme-iLotus/archives.html" />
+<meta property="og:site_name" content="iLotus" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="文章归档" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"iLotus 主题演示站点","headline":"文章归档","url":"https://isay.me/jekyll-theme-iLotus/archives.html"}</script>
+<!-- End Jekyll SEO tag -->
 
-{% for post in site.posts  %}
-  {% capture this_year %}{{ post.date | date: "%Y" }}{% endcapture %}
-  {% capture next_year %}{{ post.previous.date | date: "%Y" }}{% endcapture %}
+  <link type="application/atom+xml" rel="alternate" href="https://isay.me/jekyll-theme-iLotus/feed.xml" title="iLotus" />
+  <link rel="stylesheet" href="/jekyll-theme-iLotus/assets/css/style.css" />
+  
+</head>
+<body class="home blog lotus index">
+  
+  <nav class="lotus-nav" aria-label="主导航">
+  <ul>
+    
+    
+    
+    
+    
+    <li class="home ">
+      
+      <a href="/jekyll-theme-iLotus/" rel="bookmark" title="首页" aria-label="首页">
+        <i class="fa-solid fa-house" aria-hidden="true"></i>
+      </a>
+      
+    </li>
+    
+    
+    
+    
+    
+    <li class=" current">
+      
+      <a href="/jekyll-theme-iLotus/archives.html" rel="bookmark" title="文章归档" aria-label="文章归档" aria-current="page">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </a>
+      
+    </li>
+    
+    
+    
+    
+    
+    <li class=" ">
+      
+      <a href="/jekyll-theme-iLotus/tags.html" rel="bookmark" title="文章标签" aria-label="文章标签">
+        <i class="fa-solid fa-tags" aria-hidden="true"></i>
+      </a>
+      
+    </li>
+    
 
-  {% if forloop.first %}
-    <ul>
-        <li><span>{{this_year}} &nbsp;</span>
-            <ul>
-  {% endif %}
+    
+    
+    
+    
+    
+    <li class=" ">
+      
+      <a href="/jekyll-theme-iLotus/contact.html" rel="bookmark" title="关于我" aria-label="关于我">
+        <i class="fa-solid fa-user" aria-hidden="true"></i>
+      </a>
+      
+    </li>
+    
+    
+    
+    
+    
+    <li class=" ">
+      
+      <a href="/jekyll-theme-iLotus/links.html" rel="bookmark" title="友情链接" aria-label="友情链接">
+        <i class="fa-solid fa-link" aria-hidden="true"></i>
+      </a>
+      
+    </li>
+    
+    
+    
+    
+    
+    <li class=" ">
+      
+      <a href="https://github.com/ik0r/jekyll-theme-iLotus" rel="bookmark noopener noreferrer" target="_blank" title="博客源代码" aria-label="博客源代码">
+        <i class="fa-brands fa-github" aria-hidden="true"></i>
+      </a>
+      
+    </li>
+    
+  </ul>
+</nav>
 
-                <li>{{ post.date | date: "%m-%d" }} : <a href="{{ post.url | relative_url }}" title="{{ post.title }}">{{ post.title }}</a></li>
 
-  {% if forloop.last %}
-            </ul>
+  <p class="lotus-breadcrub">
+  <a href="/jekyll-theme-iLotus/" rel="nofollow" title="首页">首页</a>
+  <span> &gt; </span>
+  文章归档
+</p>
+
+<h1 class="lotus-pagetit">文章归档</h1>
+<article id="archives">
+
+  <ul>
+    
+      
+      
+      
+
+      
+        <li><span>2014</span>
+          <ul>
+      
+
+            <li>01-04 : <a href="/jekyll-theme-iLotus/2014/01/iLotus.html" title="iLotus主题更新">iLotus主题更新</a></li>
+
+      
+          </ul>
         </li>
-    </ul>
-  {% else %}
-    {% if this_year != next_year %}
-            </ul>
-        </li>
-    </ul>
-    <ul>
-          <li><span>{{next_year}} &nbsp;</span>
-            <ul>
-    {% endif %}
-  {% endif %}
+      
+
+    
+  </ul>
 
 
-{% endfor %}
+</article>
+
+
+
+
+
+  <footer class="lotus-footer">
+  <p>Copyright © 2011–2027 iLotus All rights reserved. Design by <a href="https://github.com/pizn/iLotus" target="_blank" rel="noopener noreferrer">zhanxin</a>.</p>
+</footer>
+
+  
+</body>
+</html>
