@@ -1,16 +1,16 @@
 <div id="disqus_thread"></div>
 <script>
-  function disqus_config() {
-      this.page.url = "{{ page.url | absolute_url }}";
-      this.page.identifier = "{{ page.pid }}";
-      this.page.title = "{{ page.title }}";
+  var disqus_config = function () {
+    this.page.url = {{ page.url | absolute_url | jsonify }};
+    this.page.identifier = {{ page.url | jsonify }};
+    this.page.title = {{ page.title | jsonify }};
   };
 
   (function() {
-      var d = document, s = d.createElement('script');
-      s.src = '//{{ site.comments.disqus.shortname }}.disqus.com/embed.js';
-      s.setAttribute('data-timestamp', +new Date());
-      (d.head || d.body).appendChild(s);
+    var d = document, s = d.createElement('script');
+    s.src = 'https://{{ site.comments.disqus.shortname }}.disqus.com/embed.js';
+    s.setAttribute('data-timestamp', +new Date());
+    (d.head || d.body).appendChild(s);
   })();
 </script>
-<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript" rel="nofollow">comments powered by Disqus.</a></noscript>
+<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript" rel="nofollow noopener">comments powered by Disqus.</a></noscript>

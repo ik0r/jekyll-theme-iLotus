@@ -10,7 +10,7 @@ layout: default
 {% for rpost in site.posts limit:4 %}
 <article class="lotus-article">
   <h3><a href="{{ rpost.url | relative_url }}" title="{{ rpost.title }}" rel="bookmark">{{ rpost.title }}</a></h3>
-  <p itemprop="description">{{ rpost.excerpt }}</p>
+  <p>{{ rpost.excerpt }}</p>
 </article>
 {% endfor %}
 <section class="lotus-double fn-clear">
@@ -18,17 +18,17 @@ layout: default
   <h3>近期文章</h3>
     <ul>
       {% for npost in site.posts limit:4 offset:4 %}
-      <li><a href="{{ npost.url | relative_url }}" pubdate="{{ npost.date | date_to_utc | date: '%Y-%m-%d' }}" title="{{ npost.title }}" rel="bookmark">{{ npost.title }}</a></li>
+      <li><a href="{{ npost.url | relative_url }}" title="{{ npost.title }}" rel="bookmark">{{ npost.title }}</a></li>
       {% endfor %}
     </ul>
   </article>
   <article class="article article-last">
   <h3>相关页面</h3>
   <ul>
-    {% for page in site.html_pages %}
-    {% if page.url != '/'%}
+    {% for p in site.html_pages %}
+    {% if p.url != '/' and p.url != '/404.html' %}
     <li>
-      <a href="{{ page.url | relative_url }}" rel="bookmark" title="{{page.title}}">{{ page.title }}</a>
+      <a href="{{ p.url | relative_url }}" rel="bookmark" title="{{ p.title }}">{{ p.title }}</a>
     </li>
     {% endif %}
     {% endfor %}
