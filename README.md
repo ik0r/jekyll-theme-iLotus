@@ -42,7 +42,7 @@ layout: home
 - `tags.html` with `layout: tags` and `permalink: /tags.html`
 - `contact.html` with `layout: page` (linked from the default menu)
 
-See the repository root for working examples.
+See the `gh-pages` branch for a demo site and working examples.
 
 ### Configuration
 
