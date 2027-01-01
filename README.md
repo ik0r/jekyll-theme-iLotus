@@ -42,7 +42,7 @@ layout: home
 - `tags.html` with `layout: tags` and `permalink: /tags.html`
 - `contact.html` with `layout: page` (linked from the default menu)
 
-See the live demo at <https://isay.me/jekyll-theme-iLotus/>. The `gh-pages` branch holds the built site, and `gh-pages-src` holds its source.
+See the live demo at <https://isay.me/jekyll-theme-iLotus/>. Its source lives on the `gh-pages` branch and is built and deployed by GitHub Actions.
 
 ### Configuration
 
