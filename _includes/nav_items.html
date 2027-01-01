@@ -1,0 +1,20 @@
+{% assign pageUrl = page.url %}
+{% assign pageUrlWithSuffix = page.url | append: '.html' %}
+{% for item in include.items %}
+  {% assign activeClass = "" %}
+  {% if pageUrl == item.url or pageUrlWithSuffix == item.url %}
+    {% assign activeClass = 'current' %}
+  {% endif %}
+  {% assign li_class = item.class | default: "" %}
+  {% if activeClass != "" %}
+    {% if li_class != "" %}{% assign li_class = li_class | append: " " %}{% endif %}
+    {% assign li_class = li_class | append: activeClass %}
+  {% endif %}
+  <li{% if li_class != "" %} class="{{ li_class }}"{% endif %}>
+    {% if item.url contains 'http://' or item.url contains 'https://' %}
+    <a href="{{ item.url }}" rel="noopener noreferrer" target="_blank" title="{{ item.title }}" aria-label="{{ item.title }}"{% if activeClass == 'current' %} aria-current="page"{% endif %}>{% if item.icon %}<i class="{{ item.icon }}" aria-hidden="true"></i>{% else %}{{ item.title }}{% endif %}</a>
+    {% else %}
+    <a href="{{ item.url | relative_url }}" title="{{ item.title }}" aria-label="{{ item.title }}"{% if activeClass == 'current' %} aria-current="page"{% endif %}>{% if item.icon %}<i class="{{ item.icon }}" aria-hidden="true"></i>{% else %}{{ item.title }}{% endif %}</a>
+    {% endif %}
+  </li>
+{% endfor %}

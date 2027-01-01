@@ -283,13 +283,13 @@ h6 {
 
 .lotus-nav {
   width: 58px;
-  height: 100%;
   background: #474747;
   background: linear-gradient( 180deg, #292929 0%, #404040 8%, #474747 14%, #474747 100%);
   border-right: 1px solid #212121;
   position: fixed;
   left: 0;
   top: 0;
+  bottom: 0;
 }
 
 .lotus-nav ul {
@@ -328,10 +328,6 @@ h6 {
   text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
 }
 
-.lotus-nav ul .last {
-  position: relative;
-}
-
 .lotus-logo {
   border-bottom: 1px solid #d0d0d0;
 }
@@ -351,7 +347,6 @@ h6 {
 
 .lotus-double .article {
   flex: 1;
-  float: left;
   margin-right: 1.5em;
   border-right: 1px dotted #c8c8c8;
 }
@@ -371,6 +366,7 @@ h6 {
 
 .lotus-post img, .lotus-article img {
   max-width: 100%;
+  height: auto;
 }
 
 .lotus-post img:hover, .lotus-article img:hover {
@@ -393,12 +389,16 @@ h6 {
   margin-top: 3em;
 }
 
-.lotus-footer-link a {
-  color: #f3f2ee;
-}
-
 .lotus-meta {
   color: #a8a8a8;
+}
+
+.ilotus-tag-item {
+  margin-right: 1em;
+}
+
+.ilotus-tag-posts {
+  margin-top: 1em;
 }
 
 /** violet-site **/
@@ -422,21 +422,6 @@ h6 {
 .violet-site h1 a:hover {
   color: #323232;
   text-decoration: none;
-}
-
-.violet-site h1 span {
-  display: inline;
-  padding: 0px 5px 0 3px;
-  position: relative;
-  line-height: 12px;
-  font-size: 10px;
-  font-family: Verdana, Arial, Helvetica, sans-serif;
-  color: #525252;
-  background: #d8d8d8;
-  border-radius: 7px 0px 7px 0;
-  top: -23px;
-  left: 5px;
-  font-weight: 600;
 }
 
 .violet-site h2 {
@@ -508,10 +493,6 @@ h6 {
   border: 1px solid #d4d4d4;
 }
 
-.iLight .violet-site h1 span {
-  background: #f1f1ed;
-}
-
 
 /*************************
  * iMac
@@ -563,6 +544,7 @@ h6 {
     width: 100%;
     height: 42px;
     top: 0;
+    bottom: auto;
     position: absolute;
     z-index: 1000;
     background: linear-gradient( 90deg, #292929 0%, #404040 8%, #474747 14%, #474747 100%);
