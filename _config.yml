@@ -14,6 +14,12 @@ plugins:
 permalink: /:year/:month/:title.html
 timezone: Asia/Shanghai
 
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - .github
+
 comments:
   provider: disqus
   disqus:
