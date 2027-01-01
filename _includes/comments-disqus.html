@@ -1,8 +1,9 @@
+{% assign disqus_identifier = page.pid | default: page.url %}
 <div id="disqus_thread"></div>
 <script>
   var disqus_config = function () {
     this.page.url = {{ page.url | absolute_url | jsonify }};
-    this.page.identifier = {{ page.url | jsonify }};
+    this.page.identifier = {{ disqus_identifier | append: '' | jsonify }};
     this.page.title = {{ page.title | jsonify }};
   };
 
