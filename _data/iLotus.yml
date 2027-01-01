@@ -3,6 +3,21 @@ copyright:
 
 columns: 1
 
+home:
+  featured_limit: 4
+  recent_limit: 4
+
+labels:
+  nav: 主导航
+  home: 首页
+  archives: 文章归档
+  recent_posts: 近期文章
+  related_pages: 相关页面
+  published: 发布于
+  license_notice: "声明: 本文采用"
+  license_attribution: "授权。转载请注明转自:"
+  license_title: "署名-非商业性使用-相同方式共享"
+
 nav_items:
   - title: 首页
     url: /

@@ -1,13 +1,17 @@
 ---
 layout: default
 ---
+{% assign labels = site.data.iLotus.labels %}
+{% assign home = site.data.iLotus.home %}
+{% assign featured_limit = home.featured_limit | default: 4 %}
+{% assign recent_limit = home.recent_limit | default: 4 %}
 <section class="lotus-logo fn-clear">
   <hgroup class="violet-site">
-    <h1><a href="{{ '/' | relative_url }}" >{{ site.title }}</a></h1>
+    <h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
     <h2>{{ site.tagline }}</h2>
   </hgroup><!-- //violet-site -->
 </section>
-{% for rpost in site.posts limit:4 %}
+{% for rpost in site.posts limit: featured_limit %}
 <article class="lotus-article">
   <h3><a href="{{ rpost.url | relative_url }}" title="{{ rpost.title }}" rel="bookmark">{{ rpost.title }}</a></h3>
   <p>{{ rpost.excerpt }}</p>
@@ -15,23 +19,23 @@ layout: default
 {% endfor %}
 <section class="lotus-double fn-clear">
   <article class="article article-first">
-  <h3>近期文章</h3>
+    <h3>{{ labels.recent_posts | default: '近期文章' }}</h3>
     <ul>
-      {% for npost in site.posts limit:4 offset:4 %}
+      {% for npost in site.posts limit: recent_limit offset: featured_limit %}
       <li><a href="{{ npost.url | relative_url }}" title="{{ npost.title }}" rel="bookmark">{{ npost.title }}</a></li>
       {% endfor %}
     </ul>
   </article>
   <article class="article article-last">
-  <h3>相关页面</h3>
-  <ul>
-    {% for p in site.html_pages %}
-    {% if p.url != '/' and p.url != '/404.html' %}
-    <li>
-      <a href="{{ p.url | relative_url }}" rel="bookmark" title="{{ p.title }}">{{ p.title }}</a>
-    </li>
-    {% endif %}
-    {% endfor %}
-  </ul>
+    <h3>{{ labels.related_pages | default: '相关页面' }}</h3>
+    <ul>
+      {% for p in site.html_pages %}
+      {% if p.url != '/' and p.url != '/404.html' %}
+      <li>
+        <a href="{{ p.url | relative_url }}" rel="bookmark" title="{{ p.title | default: p.url }}">{{ p.title | default: p.url }}</a>
+      </li>
+      {% endif %}
+      {% endfor %}
+    </ul>
   </article>
 </section>

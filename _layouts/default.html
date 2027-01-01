@@ -1,20 +1,21 @@
 <!DOCTYPE html>
-<html id="J-html" lang="{{ page.lang | default: site.lang | default: 'zh-CN' }}">
+<html lang="{{ page.lang | default: site.lang | default: 'zh-CN' }}">
 <head>
-  {% include custom-head-pre.html %}
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {% include custom-head-pre.html %}
   {% seo %}
   {% feed_meta %}
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}" />
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   {% include custom-head-post.html %}
 </head>
-<body class="home blog lotus index">
+{% assign body_class = page.body_class | default: site.body_class %}
+<body class="lotus{% if page.layout == 'home' %} index{% endif %}{% if body_class %} {{ body_class }}{% endif %}">
   {% include custom-body-pre.html %}
   {% include primary_nav.html %}
-
-  {{ content }}
-
+  <main>
+    {{ content }}
+  </main>
   {% include site_footer.html %}
   {% include custom-body-post.html %}
 </body>
